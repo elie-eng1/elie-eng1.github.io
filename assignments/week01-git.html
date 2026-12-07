@@ -24,7 +24,6 @@
 
     <h1>Git and <span>GitHub</span></h1>
 
-    <!-- SECTION 1 -->
     <section class="content-card">
         <h2>1. The Assignment</h2>
 
@@ -37,7 +36,6 @@
         </p>
     </section>
 
-    <!-- SECTION 2 -->
     <section class="content-card">
         <h2>2. What I Did</h2>
 
@@ -65,9 +63,7 @@
             and manage different versions of a project.
         </p>
 
-        <p>
-            I verified the installation using PowerShell:
-        </p>
+        <p>I verified the installation using PowerShell:</p>
 
         <pre><code>git --version</code></pre>
 
@@ -86,7 +82,7 @@
         <pre><code>git config --global user.name "elie-eng1"
 git config --global user.email "twambazelie2022@gmail.com"</code></pre>
 
-        <h3>Step 4: Generate an SSH Key</h3>
+        <h3>Step 4: Generate and Configure an SSH Key</h3>
 
         <p>
             I generated an Ed25519 SSH key and added the
@@ -98,6 +94,22 @@ git config --global user.email "twambazelie2022@gmail.com"</code></pre>
             SSH authentication allows my computer to connect
             securely to GitHub.
         </p>
+
+        <figure>
+            <img src="../images/assignments/config_ssh2.png"
+                 alt="Screenshot showing SSH configuration on my computer">
+            <figcaption>
+                Figure 1: Configuring SSH for GitHub access.
+            </figcaption>
+        </figure>
+
+        <figure>
+            <img src="../images/assignments/setting-ssh1.png"
+                 alt="Screenshot showing SSH key settings">
+            <figcaption>
+                Figure 2: SSH key settings during GitHub setup.
+            </figcaption>
+        </figure>
 
         <h3>Step 5: Test SSH Authentication</h3>
 
@@ -116,6 +128,14 @@ git config --global user.email "twambazelie2022@gmail.com"</code></pre>
         <pre><code>Hi elie-eng1! You've successfully authenticated,
 but GitHub does not provide shell access.</code></pre>
 
+        <figure>
+            <img src="../images/assignments/ssh-authentication.png"
+                 alt="PowerShell showing successful GitHub SSH authentication">
+            <figcaption>
+                Figure 3: Successful SSH authentication with GitHub.
+            </figcaption>
+        </figure>
+
         <h3>Step 6: Create a GitHub Repository</h3>
 
         <p>
@@ -131,6 +151,14 @@ but GitHub does not provide shell access.</code></pre>
             </a>
         </p>
 
+        <figure>
+            <img src="../images/assignments/github-repository.png"
+                 alt="Screenshot of my GitHub portfolio repository">
+            <figcaption>
+                Figure 4: My portfolio repository on GitHub.
+            </figcaption>
+        </figure>
+
         <h3>Step 7: Clone the Repository</h3>
 
         <p>
@@ -139,6 +167,14 @@ but GitHub does not provide shell access.</code></pre>
         </p>
 
         <pre><code>git clone git@github.com:elie-eng1/elie-eng1.github.io.git</code></pre>
+
+        <figure>
+            <img src="../images/assignments/github-repository%20-%20Copy.png"
+                 alt="Screenshot showing my GitHub repository during local setup">
+            <figcaption>
+                Figure 5: Repository setup for local development.
+            </figcaption>
+        </figure>
 
         <h3>Step 8: Stage and Commit Changes</h3>
 
@@ -167,9 +203,24 @@ git commit -m "Add project files"</code></pre>
             The push completed successfully and my project
             files appeared in the GitHub repository.
         </p>
+
+        <figure>
+            <img src="../images/assignments/github-repository%20-%20Copy%20(2).png"
+                 alt="Screenshot showing the updated GitHub repository">
+            <figcaption>
+                Figure 6: Updated repository after uploading project files.
+            </figcaption>
+        </figure>
+
+        <figure>
+            <img src="../images/assignments/assignment-documentation.png"
+                 alt="Screenshot showing my completed Git and GitHub assignment documentation">
+            <figcaption>
+                Figure 7: Evidence of my Git and GitHub assignment.
+            </figcaption>
+        </figure>
     </section>
 
-    <!-- SECTION 3 -->
     <section class="content-card">
         <h2>3. Problems and How I Solved Them</h2>
 
@@ -212,7 +263,6 @@ git commit -m "Add project files"</code></pre>
         <pre><code>ssh -T -p 443 git@ssh.github.com</code></pre>
     </section>
 
-    <!-- SECTION 4 -->
     <section class="content-card">
         <h2>4. What I Learned</h2>
 
@@ -232,7 +282,6 @@ git commit -m "Add project files"</code></pre>
         </p>
     </section>
 
-    <!-- SECTION 5 -->
     <section class="content-card">
         <h2>5. Files and References</h2>
 
@@ -265,10 +314,10 @@ git commit -m "Add project files"</code></pre>
         <h3>Evidence</h3>
 
         <p>
-            Screenshots will be stored in
+            Screenshots are stored in
             <strong>images/assignments/</strong>.
-            They will show my GitHub repository, SSH authentication
-            and successful push operation.
+            They show my SSH configuration, authentication,
+            repository setup and uploaded project files.
         </p>
     </section>
 
