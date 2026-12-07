@@ -1,26 +1,131 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Developer Portfolio</title>
+    <title>Elie | Personal Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <h1>Welcome to My Portfolio</h1>
+    <header>
+        <nav>
+            <h2 class="logo">Elie<span>.</span></h2>
 
-    <p>Hello! I am a Computer Engineering student.</p>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="public-speaking.html">Public Speaking</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <h2>My Programming Skills</h2>
-    
+    <main>
 
-    <ul>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
-        <li>C++</li>
-        <li>MySQL</li>
-    </ul>
+        <!-- Homepage introduction -->
+        <section class="hero">
+            <div class="hero-content">
+
+                <p class="intro">WELCOME TO MY PORTFOLIO</p>
+
+                <h1>Hello, I'm <span>Elie</span></h1>
+
+                <h2>Computer Engineering Student</h2>
+
+                <p>
+                    I am an aspiring software developer interested in
+                    building useful applications and solving real-world
+                    problems through technology.
+                </p>
+
+                <a href="projects.html" class="btn">
+                    Explore My Projects
+                </a>
+
+            </div>
+        </section>
+
+        <!-- Assignment pages -->
+        <section class="page-content">
+
+            <h1>My <span>Assignments</span></h1>
+
+            <div class="content-card">
+                <h2>Task 1: Git and GitHub</h2>
+
+                <p>
+                    Learn how I created a GitHub account, installed Git,
+                    configured SSH authentication, created a repository
+                    and uploaded my project.
+                </p>
+
+                <a href="assignments/week01-git.html" class="btn">
+                    View Git and GitHub Assignment
+                </a>
+            </div>
+
+            <div class="content-card">
+                <h2>Task 2: Code Editor</h2>
+
+                <p>
+                    Learn how I installed, configured and used
+                    Visual Studio Code to develop my website.
+                </p>
+
+                <a href="assignments/week01-editor.html" class="btn">
+                    View Code Editor Assignment
+                </a>
+            </div>
+
+            <div class="content-card">
+                <h2>Task 3: Building This Website</h2>
+
+                <p>
+                    Explore the steps I followed to build my personal
+                    website using HTML and CSS and publish it online.
+                </p>
+
+                <a href="assignments/week02-website.html" class="btn">
+                    View Website Assignment
+                </a>
+            </div>
+
+        </section>
+
+        <!-- Public speaking -->
+        <section class="page-content">
+
+            <h1>Public <span>Speaking</span></h1>
+
+            <div class="content-card">
+                <h2>Toastmasters Sessions</h2>
+
+                <p>
+                    This section documents my participation,
+                    experiences and learning from Toastmasters sessions.
+                </p>
+
+                <a href="public-speaking.html" class="btn">
+                    View Public Speaking
+                </a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Elie. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
 
 </body>
 </html>
+
+

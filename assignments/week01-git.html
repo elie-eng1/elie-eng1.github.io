@@ -1,0 +1,284 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Git and GitHub | Elie</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2 class="logo">Elie<span>.</span></h2>
+        <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../about.html">About</a></li>
+            <li><a href="../public-speaking.html">Public Speaking</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="page-content">
+
+    <h1>Git and <span>GitHub</span></h1>
+
+    <!-- SECTION 1 -->
+    <section class="content-card">
+        <h2>1. The Assignment</h2>
+
+        <p>
+            The task was to learn how to use Git and GitHub
+            to manage a software development project.
+            This involved creating a GitHub account, installing
+            and configuring Git, creating a repository,
+            connecting through SSH and uploading project files.
+        </p>
+    </section>
+
+    <!-- SECTION 2 -->
+    <section class="content-card">
+        <h2>2. What I Did</h2>
+
+        <h3>Step 1: Create a GitHub Account</h3>
+
+        <ol>
+            <li>Visited the GitHub website.</li>
+            <li>Created my account.</li>
+            <li>Selected the username <strong>elie-eng1</strong>.</li>
+            <li>Opened my GitHub dashboard.</li>
+        </ol>
+
+        <p>
+            Website:
+            <a href="https://github.com/" target="_blank">
+                GitHub
+            </a>
+        </p>
+
+        <h3>Step 2: Install Git</h3>
+
+        <p>
+            I installed Git on my Windows computer.
+            Git allows developers to track changes in files
+            and manage different versions of a project.
+        </p>
+
+        <p>
+            I verified the installation using PowerShell:
+        </p>
+
+        <pre><code>git --version</code></pre>
+
+        <h3>Step 3: Configure Git</h3>
+
+        <p>
+            I configured my Git username and email address.
+            This information identifies the author of my commits.
+        </p>
+
+        <p>
+            The configuration uses these commands.
+            Replace the example values with your actual identity:
+        </p>
+
+        <pre><code>git config --global user.name "elie-eng1"
+git config --global user.email "twambazelie2022@gmail.com"</code></pre>
+
+        <h3>Step 4: Generate an SSH Key</h3>
+
+        <p>
+            I generated an Ed25519 SSH key and added the
+            public key to my GitHub account.
+            The private key remained on my computer.
+        </p>
+
+        <p>
+            SSH authentication allows my computer to connect
+            securely to GitHub.
+        </p>
+
+        <h3>Step 5: Test SSH Authentication</h3>
+
+        <p>
+            I tested the SSH connection through port 443
+            using the following command:
+        </p>
+
+        <pre><code>ssh -T -p 443 git@ssh.github.com</code></pre>
+
+        <p>
+            GitHub confirmed successful authentication
+            with the message:
+        </p>
+
+        <pre><code>Hi elie-eng1! You've successfully authenticated,
+but GitHub does not provide shell access.</code></pre>
+
+        <h3>Step 6: Create a GitHub Repository</h3>
+
+        <p>
+            I created a public repository named
+            <strong>elie-eng1.github.io</strong>.
+            This repository stores the files for my portfolio website.
+        </p>
+
+        <p>
+            <a href="https://github.com/elie-eng1/elie-eng1.github.io"
+               target="_blank">
+                View my repository
+            </a>
+        </p>
+
+        <h3>Step 7: Clone the Repository</h3>
+
+        <p>
+            I cloned the remote repository to my local computer
+            so that I could work on the files using VS Code.
+        </p>
+
+        <pre><code>git clone git@github.com:elie-eng1/elie-eng1.github.io.git</code></pre>
+
+        <h3>Step 8: Stage and Commit Changes</h3>
+
+        <p>
+            After creating and editing files, I staged
+            the changes and recorded them in Git.
+        </p>
+
+        <pre><code>git add .
+git commit -m "Add project files"</code></pre>
+
+        <p>
+            The first command stages the changes.
+            The second command creates a commit.
+        </p>
+
+        <h3>Step 9: Push Changes to GitHub</h3>
+
+        <p>
+            I uploaded my local commits to the remote main branch.
+        </p>
+
+        <pre><code>git push origin main</code></pre>
+
+        <p>
+            The push completed successfully and my project
+            files appeared in the GitHub repository.
+        </p>
+    </section>
+
+    <!-- SECTION 3 -->
+    <section class="content-card">
+        <h2>3. Problems and How I Solved Them</h2>
+
+        <h3>Problem 1: SSH Host Authenticity Confirmation</h3>
+
+        <p>
+            When connecting to GitHub through SSH for the first time,
+            PowerShell displayed a message asking me to confirm
+            the authenticity of the host.
+        </p>
+
+        <p>
+            I checked the displayed host information and accepted
+            the connection. GitHub subsequently confirmed successful
+            authentication.
+        </p>
+
+        <h3>Problem 2: Git Branch Reference Error</h3>
+
+        <p>
+            During an earlier push attempt, I received the error:
+        </p>
+
+        <pre><code>error: src refspec main does not match any</code></pre>
+
+        <p>
+            The local main branch had not yet been established
+            with a commit. I completed the repository setup,
+            created the necessary commit and later pushed
+            the main branch successfully.
+        </p>
+
+        <h3>Problem 3: SSH Connection</h3>
+
+        <p>
+            I used GitHub's SSH connection through port 443
+            and successfully authenticated using:
+        </p>
+
+        <pre><code>ssh -T -p 443 git@ssh.github.com</code></pre>
+    </section>
+
+    <!-- SECTION 4 -->
+    <section class="content-card">
+        <h2>4. What I Learned</h2>
+
+        <p>
+            Through this assignment, I learned how Git helps
+            developers track changes and manage project versions.
+            I also learned how GitHub stores repositories online
+            and how SSH authentication connects my computer
+            securely to GitHub.
+        </p>
+
+        <p>
+            I gained practical experience using commands such as
+            git clone, git add, git commit and git push.
+            I also learned that errors are part of software
+            development and can be solved through troubleshooting.
+        </p>
+    </section>
+
+    <!-- SECTION 5 -->
+    <section class="content-card">
+        <h2>5. Files and References</h2>
+
+        <h3>Project Information</h3>
+
+        <ul>
+            <li>GitHub username: elie-eng1</li>
+            <li>Repository: elie-eng1.github.io</li>
+            <li>Operating system: Windows 11</li>
+            <li>Terminal: PowerShell</li>
+        </ul>
+
+        <h3>Useful References</h3>
+
+        <ul>
+            <li>
+                <a href="https://git-scm.com/doc"
+                   target="_blank">Official Git Documentation</a>
+            </li>
+            <li>
+                <a href="https://docs.github.com/"
+                   target="_blank">GitHub Documentation</a>
+            </li>
+            <li>
+                <a href="https://docs.github.com/en/authentication/connecting-to-github-with-ssh"
+                   target="_blank">GitHub SSH Authentication Guide</a>
+            </li>
+        </ul>
+
+        <h3>Evidence</h3>
+
+        <p>
+            Screenshots will be stored in
+            <strong>images/assignments/</strong>.
+            They will show my GitHub repository, SSH authentication
+            and successful push operation.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Elie. All Rights Reserved.</p>
+</footer>
+
+<script src="../js/main.js"></script>
+
+</body>
+</html>
